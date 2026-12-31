@@ -31,13 +31,13 @@ Explored sales performance through visualizations, including revenue trends and 
 
 ## Repository Structure
 
-| Directory / File | Description |
-|---|---|
-| `Data/` | Project datasets |
-| `SQL Queries/` | SQL queries used for data extraction and analysis |
-| `analysis.ipynb` | Python-based data analysis |
-| `MayRevenueGraph.png` | Revenue visualization for May |
-| `Presentation Slides/` | Project findings and analytical presentations |
+| Directory / File       | Description                                       |
+|------------------------|---------------------------------------------------|
+| `Data/`                | Project datasets                                  |
+| `SQL Queries/`         | SQL queries used for data extraction and analysis |
+| `Visuals/`             | Graphs, Plots, and Data Visualizations            |
+| `analysis.ipynb`       | Python-based data analysis                        |
+| `Presentation Slides/` | Project findings and analytical presentations     |
 
 ## Project Status
 
